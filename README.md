@@ -1,12 +1,12 @@
-# Agent Skills for Useful AI Workflows
+# Agent Skills by Fieldcraft — Workflows for Decisions and Delivery
 
 <p align="center">
-  <img src="assets/agent-skills-banner.svg" alt="Agent Skills: focused, practical workflows for AI assistants" width="100%">
+  <img src="assets/agent-skills-banner.svg" alt="Fieldcraft: practical AI agent skills for analysis, product discovery, planning, and execution" width="100%">
 </p>
 
 <p align="center">
-  <strong>Focused instructions that help AI agents do useful work—and show how they did it.</strong><br>
-  Practical <code>SKILL.md</code> workflows for building, writing, planning, learning, and everyday decisions.
+  <strong>Turn messy inputs into clearer decisions and work you can verify.</strong><br>
+  A portable library of focused <code>SKILL.md</code> workflows for AI agents—from product discovery and management reports to planning, design review, and everyday work.
 </p>
 
 <p align="center">
@@ -15,54 +15,187 @@
   <img alt="Agent Skills format" src="https://img.shields.io/badge/format-SKILL.md-16a085?style=for-the-badge">
 </p>
 
-## What are Agent Skills?
+**Agent Skills by Fieldcraft** is the collection name. The GitHub URL remains `goutham-valugula/agent-skills`, preserving existing links and the searchable phrase “agent skills.” These are reusable instructions, not standalone apps or magic capabilities: each workflow explains when it fits, what evidence to use, how to work through the task, and what a reviewable result should contain. Tool access still depends on the assistant you use.
 
-An **Agent Skill** is a reusable workflow that tells an AI assistant when a task fits, what steps matter, and what a useful result should include. These are more than one-line prompt recipes: each skill is meant to guide an AI agent toward a clear, reviewable outcome, with practical checks and honest limits.
+## Start here
 
-This public collection includes AI assistant skills for interface design and review, communication, planning, learning, research, troubleshooting, and more. The files use the open `SKILL.md` format; they work in products that support Agent Skills, but installation and tool access vary by assistant.
+| If you need to… | Try this workflow |
+|---|---|
+| Turn business data into an executive-ready analysis | [Decision Report Studio](skills/analysis/decision-report-studio/SKILL.md) |
+| Evaluate a product idea before building | [Evidence to Experiment](skills/product-discovery/evidence-to-experiment/SKILL.md) |
+| Create a clear first-version product brief | [Lean Product Brief](skills/product-strategy/lean-product-brief/SKILL.md) |
+| Challenge a strategy before committing time or money | [Strategy Red Team](skills/product-strategy/strategy-red-team/SKILL.md) |
+| Compare competitors and alternatives | [Competitor Landscape Report](skills/analysis/competitor-landscape-report/SKILL.md) |
+| Plan a realistic week around real capacity | [Weekly Outcome Planner](skills/planning/weekly-outcome-planner/SKILL.md) |
+| Improve and visually review a web interface | [Design to Ship Reviewer](skills/design-development/design-to-ship-reviewer/SKILL.md) |
 
-## Featured workflow: design to ship
+### Use a skill in one prompt
 
-**[Design to ship reviewer](skills/design-development/design-to-ship-reviewer/SKILL.md)** helps a coding-capable agent turn a product brief into a coherent interface, work with the project's existing components, inspect the result in a browser, and report visible quality issues. It emphasizes real screenshots, responsive behavior, accessibility basics, and evidence—not vague instructions to “make it beautiful.”
+1. Open a workflow from the index below and provide its `SKILL.md` to an assistant that supports reusable skills.
+2. Give it the relevant task context and files, plus any constraints or tool permissions.
+3. Ask for the workflow by name. Review important calculations, sources, assumptions, and proposed actions.
 
-> Try it: “Review this app against the brief, improve the most important screen using the existing design system, check it at desktop and mobile sizes, and show me what you verified.”
+Example:
+
+```text
+Use the Evidence to Experiment skill on these customer notes.
+Separate direct evidence from assumptions, rank the riskiest assumptions,
+and propose one low-cost behavioral test with clear pass/fail criteria.
+Do not contact anyone or publish anything.
+```
+
+The workflows aim to make uncertainty visible and keep consequential actions reviewable. They do not guarantee correct output, replace qualified professionals, or grant the assistant access or permission it does not already have. Many new product-management workflows are still drafts and have not yet been evaluated on representative tasks; see [research notes](RESEARCH.md).
 
 ## Browse by domain
 
 Start with a work area, then choose just one skill:
 
-- **[Accounting & Finance](skills/accounting-finance/README.md):** review exported bank and bookkeeping records for matches and exceptions.
+- **[Accounting & Finance](skills/accounting-finance/README.md):** have an AI agent compare exported bank and bookkeeping records, suggest matches, and flag exceptions for human review.
 - **[Design & Development](skills/design-development/README.md):** review and improve an interface with browser evidence.
 - **Communication, planning, learning, and daily work:** choose from the individual skills below.
 
 Each skill is a standalone folder with its own `SKILL.md`. You can take just one skill; you do not need to use or install the whole collection. New industry folders will be added when there is a distinct, useful workflow for that domain—not just to fill a category.
 
-## Browse the AI skills collection
+## Browse the collection
 
-| Area | Skill | What it helps with | Status |
-|---|---|---|---|
-| **Accounting & Finance** | [Bank reconciliation reviewer](skills/accounting-finance/bank-reconciliation-reviewer/SKILL.md) | Compare bank and ledger exports; flag uncertain matches for human review | New workflow; evaluation pending |
-| **Build & review** | [Design to ship reviewer](skills/design-development/design-to-ship-reviewer/SKILL.md) | Shape, implement, and review an interface with browser evidence | New workflow; evaluation pending |
-| Documents | [Document to next steps](skills/document-to-next-steps/SKILL.md) | Understand a letter or notice and list its stated actions | Research draft |
-| Communication | [Inbox to action list](skills/inbox-to-action-list/SKILL.md) | Turn supplied messages into actions, dates, and draft replies | Starter workflow |
-| Communication | [Meeting prep and follow-up](skills/meeting-prep-follow-up/SKILL.md) | Prepare an agenda and capture decisions, owners, and next steps | Starter workflow |
-| Communication | [Write a clear reply](skills/write-a-clear-reply/SKILL.md) | Draft a natural reply based on the facts provided | Starter workflow |
-| Decisions | [Compare my options](skills/compare-my-options/SKILL.md) | Compare choices against your priorities and recommend a next step | Starter workflow |
-| Research | [Buy with confidence](skills/buy-with-confidence/SKILL.md) | Compare current products, prices, and trade-offs before purchase | Starter workflow |
-| Planning | [Plan my week](skills/plan-my-week/SKILL.md) | Turn commitments and available time into a realistic weekly plan | Starter workflow |
-| Travel | [Plan a trip](skills/plan-a-trip/SKILL.md) | Build a sourced itinerary without booking anything | Starter workflow |
-| Career | [Apply with accuracy](skills/apply-with-accuracy/SKILL.md) | Tailor an application to a role without inventing experience | Starter workflow |
-| Learning | [Learn something new](skills/learn-something-new/SKILL.md) | Get a clear lesson, example, and practice matched to your level | Starter workflow |
-| Troubleshooting | [Troubleshoot step by step](skills/troubleshoot-step-by-step/SKILL.md) | Diagnose a problem safely, one meaningful change at a time | Starter workflow |
+Start with the job you need done. Each link opens a standalone skill; install or share only the ones you need. The product workflows are drafts until evaluated on representative tasks.
 
-## Use a skill
+| Area | Workflow | What it does |
+|---|---|---|
+| Analysis | [Decision Report Studio](skills/analysis/decision-report-studio/SKILL.md) | Turn source data into a reconciled, decision-ready management report. |
+| Analysis | [SWOT Decision Report](skills/analysis/swot-decision-report/SKILL.md) | Build an evidence-backed SWOT and convert implications into testable actions. |
+| Analysis | [Competitor Landscape Report](skills/analysis/competitor-landscape-report/SKILL.md) | Compare competitors and substitutes with dated sources and explicit unknowns. |
+| Discovery | [Evidence to Experiment](skills/product-discovery/evidence-to-experiment/SKILL.md) | Prioritize risky assumptions and design behavior-based validation tests. |
+| Discovery | [Customer Interview Guide](skills/product-discovery/customer-interview-guide/SKILL.md) | Prepare neutral interviews about real user behavior and workarounds. |
+| Discovery | [Interview Synthesis](skills/product-discovery/interview-synthesis/SKILL.md) | Synthesize interviews while retaining evidence, exceptions, and sample limits. |
+| Discovery | [Opportunity Tree](skills/product-discovery/opportunity-tree/SKILL.md) | Connect user outcomes to evidence-backed opportunities, solutions, and tests. |
+| Product strategy | [Lean Product Brief](skills/product-strategy/lean-product-brief/SKILL.md) | Frame the user problem, measurable outcome, first scope, and non-goals. |
+| Product strategy | [Feature Priority Brief](skills/product-strategy/feature-priority-brief/SKILL.md) | Prioritize user opportunities transparently without false-precision scoring. |
+| Product strategy | [Outcome Roadmap](skills/product-strategy/outcome-roadmap/SKILL.md) | Build a flexible roadmap around measurable outcomes, confidence, and learning gates. |
+| Product strategy | [Strategy Red Team](skills/product-strategy/strategy-red-team/SKILL.md) | Stress-test a plan’s load-bearing assumptions and define cheap kill tests. |
+| Planning | [Decision Brief Builder](skills/strategy/decision-brief-builder/SKILL.md) | Compare consequential choices and recommend an evidence-driven next step. |
+| Planning | [Weekly Outcome Planner](skills/planning/weekly-outcome-planner/SKILL.md) | Build a realistic weekly plan with trade-offs, buffers, and fallback actions. |
+| Execution | [Quarterly Outcome Setter](skills/product-execution/quarterly-outcome-setter/SKILL.md) | Draft measurable quarterly objectives and key results with baseline checks. |
+| Execution | [Sprint Commitment Planner](skills/product-execution/sprint-commitment-planner/SKILL.md) | Plan sprint work against actual capacity, dependencies, and readiness. |
+| Execution | [Launch Pre-mortem](skills/product-execution/launch-premortem/SKILL.md) | Rank plausible launch failure modes and define mitigations and triggers. |
+| Build & review | [Design to Ship Reviewer](skills/design-development/design-to-ship-reviewer/SKILL.md) | Improve an interface and inspect the rendered result with browser evidence. |
+| Finance | [Bank Reconciliation Reviewer](skills/accounting-finance/bank-reconciliation-reviewer/SKILL.md) | Compare bank and ledger exports; surface uncertain matches for human review. |
+| Documents | [Document to Next Steps](skills/document-to-next-steps/SKILL.md) | Extract stated actions and deadlines from supplied documents. |
+| Communication | [Inbox to Action List](skills/inbox-to-action-list/SKILL.md) | Turn supplied messages into actions, dates, and draft replies. |
+| Communication | [Meeting Prep and Follow-up](skills/meeting-prep-follow-up/SKILL.md) | Prepare an agenda and capture decisions, owners, and next steps. |
+| Communication | [Write a Clear Reply](skills/write-a-clear-reply/SKILL.md) | Draft a natural reply using only supported facts. |
+| Decisions | [Compare My Options](skills/compare-my-options/SKILL.md) | Compare options against user priorities and recommend a next step. |
+| Research | [Buy with Confidence](skills/buy-with-confidence/SKILL.md) | Compare current products, prices, and trade-offs before purchase. |
+| Planning | [Plan My Week](skills/plan-my-week/SKILL.md) | Turn commitments and available time into a weekly plan. |
+| Travel | [Plan a Trip](skills/plan-a-trip/SKILL.md) | Build a sourced itinerary without booking anything. |
+| Career | [Apply with Accuracy](skills/apply-with-accuracy/SKILL.md) | Tailor an application without inventing experience. |
+| Learning | [Learn Something New](skills/learn-something-new/SKILL.md) | Get a clear lesson, example, and practice matched to your level. |
+| Troubleshooting | [Troubleshoot Step by Step](skills/troubleshoot-step-by-step/SKILL.md) | Diagnose a problem safely, changing one meaningful variable at a time. |
 
-1. Open the skill folder that matches your task and review its `SKILL.md`.
-2. Give the file to an AI assistant that supports Agent Skills, or follow that product's current installation instructions.
-3. Ask for the example task shown in the skill, then provide only the context it needs.
-4. Review important claims, sources, and proposed actions before relying on the result.
+## Install in your AI assistant
 
-Platform support differs: a skill can describe a workflow, but it cannot give an assistant tools or permissions that the platform does not provide. The repository does not claim that every skill works identically in every AI product.
+Every workflow is a folder containing `SKILL.md`. Install the **whole skill folder** (not just the Markdown file) so any future `scripts/`, `references/`, or `assets/` remain available. Use a project-level install to share with that project, or a user-level install for your own account. From the cloned collection, set `SKILL` to the chosen folder. For a project-level install in a different repository, set it to the full source path.
+
+```sh
+# Clone once, then enter the collection
+git clone https://github.com/goutham-valugula/agent-skills.git
+cd agent-skills
+SKILL="$PWD/skills/analysis/decision-report-studio"
+```
+
+### Claude Code
+
+```sh
+# Available across your projects
+mkdir -p ~/.claude/skills
+cp -R "$SKILL" ~/.claude/skills/
+
+# Or project-only: run from your project root
+mkdir -p .claude/skills
+cp -R "$SKILL" .claude/skills/
+```
+
+Start/reload Claude Code and invoke by its skill name, for example `/decision-report-studio`, or describe a matching task for automatic selection. See [Claude Code skills docs](https://code.claude.com/docs/en/skills).
+
+### Codex CLI / IDE extension
+
+```sh
+# Project-level; run from your project root
+mkdir -p .agents/skills
+cp -R "$SKILL" .agents/skills/
+
+# Or user-level, available across projects
+mkdir -p ~/.agents/skills
+cp -R "$SKILL" ~/.agents/skills/
+```
+
+In Codex, run `/skills` or type `$` to select a skill. Codex detects changes automatically; restart if it does not appear. See [OpenAI's skill guide](https://learn.chatgpt.com/docs/build-skills).
+
+### Gemini CLI
+
+Use the CLI installer from the repository root:
+
+```sh
+gemini skills install ./skills/analysis/decision-report-studio
+```
+
+Add `--scope workspace` for a project-only install. Then use `/skills list` and `/skills reload`. See [Gemini CLI Agent Skills docs](https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/using-agent-skills.md).
+
+### GitHub Copilot (VS Code, CLI, and coding agent)
+
+For a repository-level skill shared with Copilot, place the folder under `.github/skills/`:
+
+```sh
+mkdir -p .github/skills
+cp -R "$SKILL" .github/skills/
+```
+
+For a personal GitHub Copilot CLI skill, use `~/.copilot/skills/`:
+
+```sh
+mkdir -p ~/.copilot/skills
+cp -R "$SKILL" ~/.copilot/skills/
+```
+
+Open a new Copilot chat/agent session and invoke the skill by name or describe its task. See [GitHub's skills guide](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-skills) and [VS Code Agent Skills reference](https://code.visualstudio.com/docs/agents/reference/agent-skills-reference) for host/version-specific directories and behavior.
+
+### Cursor
+
+```sh
+# Project-level
+mkdir -p .cursor/skills
+cp -R "$SKILL" .cursor/skills/
+
+# Or user-level
+mkdir -p ~/.cursor/skills
+cp -R "$SKILL" ~/.cursor/skills/
+```
+
+Open a fresh Agent chat and ask for the skill by name or describe its task. Check [Cursor's current skills docs](https://cursor.com/docs/skills) for version-specific behavior.
+
+### Grok Code
+
+The xAI `grok` coding CLI documents project skills under `.grok/skills/` and personal skills under `~/.grok/skills/`:
+
+```sh
+# Project-level
+mkdir -p .grok/skills
+cp -R "$SKILL" .grok/skills/
+
+# Or user-level
+mkdir -p ~/.grok/skills
+cp -R "$SKILL" ~/.grok/skills/
+```
+
+Invoke it by its slash command, e.g. `/decision-report-studio`. This refers to the **Grok coding CLI** documented by xAI; do not assume the same folder-based installation works in the Grok mobile/web chat app. See [xAI's Grok skills guide](https://github.com/xai-org/grok-build/blob/main/crates/codegen/xai-grok-pager/docs/user-guide/08-skills.md).
+
+### ChatGPT and other assistants
+
+- **ChatGPT desktop / Codex:** standalone local skills are supported in the desktop app and Codex. Install the folder in a supported local skills location, then select it from Skills or invoke with `@` in ChatGPT / `$` or `/skills` in Codex.
+- **ChatGPT on the web or mobile:** the official path for reusable skills across Chat and Work is a **plugin that packages the skill**. A raw repository folder is not, by itself, an installable ChatGPT plugin. See [OpenAI's skill guide](https://learn.chatgpt.com/docs/build-skills).
+- **Other products:** if the assistant supports the Agent Skills `SKILL.md` format, install the folder in the product's documented skills directory. Otherwise, attach or paste `SKILL.md` and ask the assistant to follow it for that conversation. This manual fallback does not create persistent skill discovery, tool access, or automatic invocation.
+
+For other Agent Skills-compatible coding agents, use that product’s documented skill directory; support and features differ by version. For a chat product without native Agent Skills support, attach or paste the `SKILL.md` for that conversation. Review a skill before granting access to files or tools: skills provide instructions, not permissions or guaranteed results.
 
 ## How we build these AI workflows
 
@@ -87,4 +220,4 @@ The skills are workflows and drafts, not professional certification or a guarant
 
 ---
 
-<p align="center"><sub>Built for clearer, more useful AI-agent workflows. Focused skills, practical checks, honest limits.</sub></p>
+<p align="center"><sub>Pick a workflow. Give it to your AI agent. Get a clearer, more reviewable result.</sub></p>
