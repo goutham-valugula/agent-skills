@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
-  <title id="title">Agent Skills by Fieldcraft</title>
+  <title id="title">Agent Skills by Gautix</title>
   <desc id="desc">Practical AI agent workflows for analysis, product discovery, planning, and delivery.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -27,7 +27,7 @@
     <circle cx="58" cy="55" r="6" fill="#21183d"/>
   </g>
 
-  <text x="66" y="194" fill="#fff" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="66" font-weight="760" letter-spacing="-2">Agent Skills by Fieldcraft</text>
+  <text x="66" y="194" fill="#fff" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="60" font-weight="760" letter-spacing="-2">Agent Skills by Gautix</text>
   <text x="70" y="239" fill="#d8d4ed" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="24" font-weight="450">Focused workflows for AI assistants that do real work.</text>
   <g transform="translate(70 274)" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="700" letter-spacing=".5">
     <rect width="132" height="32" rx="16" fill="#ffffff" opacity=".13"/><text x="18" y="21" fill="#fff">BUILD &amp; REVIEW</text>

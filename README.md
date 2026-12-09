@@ -1,7 +1,7 @@
-# Agent Skills by Fieldcraft — Workflows for Decisions and Delivery
+# Agent Skills by Gautix — Workflows for Decisions and Delivery
 
 <p align="center">
-  <img src="assets/agent-skills-banner.svg" alt="Fieldcraft: practical AI agent skills for analysis, product discovery, planning, and execution" width="100%">
+  <img src="assets/agent-skills-banner.svg" alt="Gautix: practical AI agent skills for analysis, product discovery, planning, and execution" width="100%">
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
   <img alt="Agent Skills format" src="https://img.shields.io/badge/format-SKILL.md-16a085?style=for-the-badge">
 </p>
 
-**Agent Skills by Fieldcraft** is the collection name. The GitHub URL remains `goutham-valugula/agent-skills`, preserving existing links and the searchable phrase “agent skills.” These are reusable instructions, not standalone apps or magic capabilities: each workflow explains when it fits, what evidence to use, how to work through the task, and what a reviewable result should contain. Tool access still depends on the assistant you use.
+**Agent Skills by Gautix** is the collection name. The GitHub URL remains `goutham-valugula/agent-skills`, preserving existing links and the searchable phrase “agent skills.” These are reusable instructions, not standalone apps or magic capabilities: each workflow explains when it fits, what evidence to use, how to work through the task, and what a reviewable result should contain. Tool access still depends on the assistant you use.
 
 ## Start here
 
