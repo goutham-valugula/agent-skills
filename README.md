@@ -1,7 +1,7 @@
 # Agent Skills by Gautix — Workflows for Decisions and Delivery
 
 <p align="center">
-  <img src="assets/agent-skills-banner.svg" alt="Gautix: practical AI agent skills for analysis, product discovery, planning, and execution" width="100%">
+  <img src="assets/gautix-agent-skills-banner.svg" alt="Gautix: practical AI agent skills for analysis, product discovery, planning, and execution" width="100%">
 </p>
 
 <p align="center">
