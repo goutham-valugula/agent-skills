@@ -42,3 +42,7 @@ Never invent customer evidence, stakeholder agreement, commitments, dates, or su
 ## Example
 
 “Turn these support notes and product idea into a one-page brief. Clarify the user problem, distinguish evidence from assumptions, propose a measurable first-slice outcome, and list what we should not build yet.”
+
+## Output shape
+
+A short illustrative sample is in [references/example-output.md](references/example-output.md). Match its structure, not its content; every name and figure in it is fictional.

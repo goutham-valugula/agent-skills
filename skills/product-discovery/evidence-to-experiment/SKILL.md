@@ -34,3 +34,7 @@ Do not contact people, create accounts, spend money, or publish experiments with
 ## Example
 
 “We think small distributors lose time reconciling picked items with order records. Use these three operator interviews and sample packing sheets to identify the riskiest assumptions, then design a one-week test that measures actual completion time and error detection before we build.”
+
+## Output shape
+
+A short illustrative sample is in [references/example-output.md](references/example-output.md). Match its structure, not its content; every name and figure in it is fictional.

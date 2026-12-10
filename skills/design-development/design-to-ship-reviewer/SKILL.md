@@ -45,3 +45,7 @@ Keep the handoff short and factual. Never call a screen “pixel-perfect,” “
 ## Example request
 
 “Review this small-business dashboard against the attached brief. Improve the main screen using its existing components, make the primary action obvious, check desktop and mobile in the browser, and show me screenshots plus anything you could not verify.”
+
+## Output shape
+
+A short illustrative sample is in [references/example-output.md](references/example-output.md). Match its structure, not its content; every name and figure in it is fictional.

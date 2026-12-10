@@ -28,3 +28,7 @@ Use the user's timezone. Do not schedule, contact people, or change task/calenda
 
 ## Example
 “Here are my deadlines, meetings, and tasks for next week. Pick the three outcomes that matter most, fit them into realistic capacity with buffers, tell me what to defer, and give me a fallback if Wednesday disappears.”
+
+## Output shape
+
+A short illustrative sample is in [references/example-output.md](references/example-output.md). Match its structure, not its content; every name and figure in it is fictional.

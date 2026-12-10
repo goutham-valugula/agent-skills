@@ -68,3 +68,7 @@ Deliver the requested artifact if tools support it. Otherwise provide a structur
 ## Example
 
 “Use these quarterly sales and cost exports to make a management report. Compare with the prior quarter and same quarter last year, show location and client concentration, flag data limitations, and finish with three evidence-linked actions. Do not alter the source files.”
+
+## Output shape
+
+A short illustrative sample is in [references/example-output.md](references/example-output.md). Match its structure, not its content; every name and figure in it is fictional.

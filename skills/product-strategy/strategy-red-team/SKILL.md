@@ -33,3 +33,7 @@ Do not contact users, launch experiments, spend, publish, or make commitments wi
 ## Example
 
 “Red-team this proposal to build a paid AI reporting product over six weeks. Identify the few assumptions that could kill it, steelman the case, and give me the cheapest tests and stop criteria before I commit the build time.”
+
+## Output shape
+
+A short illustrative sample is in [references/example-output.md](references/example-output.md). Match its structure, not its content; every name and figure in it is fictional.

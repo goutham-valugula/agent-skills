@@ -67,3 +67,7 @@ Mark `Not found` or `Not publicly stated` instead of guessing. Do not infer abse
 ## Example
 
 “Compare the main tools and manual alternatives used by small distributors to track packing accuracy. Focus on Malaysia, published prices, offline capability, lot/serial traceability, and time to set up. Cite current sources, mark unknowns, and recommend the smallest test that would validate our proposed positioning.”
+
+## Output shape
+
+A short illustrative sample is in [references/example-output.md](references/example-output.md). Match its structure, not its content; every name and figure in it is fictional.
