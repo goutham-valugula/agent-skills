@@ -27,6 +27,16 @@ Do not request bank logins, passwords, one-time codes, full card numbers, or unr
 6. **Label every bank and ledger row.** Use clear statuses such as `Unique likely match`, `Possible match — review`, `Unmatched bank item`, `Unmatched ledger item`, `Possible duplicate`, `Timing item to check`, or `Data issue`. Keep ambiguous items unresolved and state exactly what evidence is missing.
 7. **Recheck coverage and arithmetic.** Ensure every source row is accounted for once in the review output, no transaction is matched twice, and any grouped totals equal their component rows. Compare row counts and totals with the source exports.
 
+## Optional script
+
+If the assistant can run Python, use `scripts/match.py` for the mechanical first pass. It applies the matching rules above deterministically, never edits the source files, and writes a worksheet CSV plus a JSON summary (row counts, totals, optional opening/closing balance check, coverage check). Review and explain its output; do not re-derive the matches by hand.
+
+```sh
+python scripts/match.py --bank bank.csv --ledger ledger.csv --out worksheet.csv --date-format %d/%m/%Y --window 5
+```
+
+Run it with `--help` for column mapping (including separate debit and credit columns). Dates are never guessed: pass the format. Without Python, follow the workflow above by hand.
+
 ## Output
 
 Lead with the account/period reviewed and the overall status. Then provide:
@@ -48,3 +58,7 @@ Keep source references beside each proposed match so a person can verify it quic
 ## Example request
 
 “Compare these bank CSV and bookkeeping exports for October. The account is in SGD and the dates are day/month/year. Flag exact matches, partial or batch payments, duplicates, and anything uncertain. Do not change the files or post entries.”
+
+## Output shape
+
+A short illustrative sample is in [references/example-output.md](references/example-output.md). Match its structure, not its content; every name and figure in it is fictional.

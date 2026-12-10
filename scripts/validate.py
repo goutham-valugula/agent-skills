@@ -11,6 +11,7 @@ Checks
     safe as a plain YAML scalar (no ": " or " #", which break parsers)
   - skill names are unique
   - skills named inside a description actually exist
+  - relative links inside each SKILL.md (references/, scripts/) resolve
   - every skill is linked from README.md, and no README link is broken
 """
 import re
@@ -55,6 +56,9 @@ for f in sorted((ROOT / "skills").rglob("SKILL.md")):
     if name in skills:
         err(f, f"duplicate skill name '{name}'")
     skills[name] = f
+    for link in re.findall(r"\]\((?!https?:|#|mailto:)([^)#\s]+)\)", text):
+        if not (f.parent / link).exists():
+            err(f, f"broken relative link '{link}'")
 
 for name, f in skills.items():
     desc = re.search(r"^description: (.*)$", f.read_text(encoding="utf-8"), re.M)
