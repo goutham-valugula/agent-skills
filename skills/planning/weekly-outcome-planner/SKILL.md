@@ -1,6 +1,6 @@
 ---
 name: weekly-outcome-planner
-description: Convert goals, tasks, deadlines, and commitments into a realistic weekly execution plan with trade-offs, buffers, dependencies, and a daily restart point. Use for weekly planning, overloaded schedules, or resetting priorities.
+description: Convert goals, tasks, deadlines, and commitments into an outcome-based weekly plan with trade-offs, deferrals, dependencies, a fallback, and a daily restart point. Use for overloaded weeks, work-planning, or resetting priorities. For a quick everyday schedule, use plan-my-week.
 ---
 
 # Weekly Outcome Planner

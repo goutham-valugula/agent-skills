@@ -5,7 +5,7 @@ description: Turn supplied business or operational data into a polished, decisio
 
 # Decision Report Studio
 
-Create a report that helps a named audience make a decision—not merely a collection of charts. The user-provided Q3 performance-report screenshots are a visual reference for hierarchy and density: a strong cover, executive summary, contextual comparisons, segment scorecards, concise insight cards, and an action plan. Reproduce the information architecture only; never reuse confidential names, figures, wording, or branded artwork from a reference.
+Create a report that helps a named audience make a decision—not merely a collection of charts. Aim for a clear hierarchy: a strong cover, executive summary, contextual comparisons, segment scorecards, concise insight cards, and an action plan. If the user supplies a reference report, reproduce its information architecture only; never reuse confidential names, figures, wording, or branded artwork from it.
 
 ## 1. Establish the reporting contract
 

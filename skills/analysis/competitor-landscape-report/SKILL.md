@@ -1,6 +1,6 @@
 ---
 name: competitor-landscape-report
-description: Build a source-backed competitor and substitute analysis with a transparent comparison matrix, positioning map, evidence dates, gaps, and strategic recommendations. Use for product strategy, market entry, pricing/positioning, or evaluating alternatives.
+description: Build a source-backed competitor and substitute analysis with a transparent comparison matrix, positioning map, evidence dates, gaps, and strategic recommendations. Use for product strategy, market entry, pricing and positioning. For choosing a product to buy, use buy-with-confidence.
 ---
 
 # Competitor Landscape Report

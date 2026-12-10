@@ -1,6 +1,6 @@
 ---
 name: decision-brief-builder
-description: Turn an ambiguous or consequential choice into a concise decision brief with explicit criteria, evidence, trade-offs, reversibility, and a recommended next experiment. Use for choosing paths, investments, priorities, or strategic bets.
+description: Turn a consequential or ambiguous choice, such as a path, investment, priority, or strategic bet, into a concise decision brief with criteria, evidence, trade-offs, reversibility, and a next experiment. Use for choosing paths, investments, priorities, or strategic bets. For simple everyday comparisons, use compare-my-options.
 ---
 
 # Decision Brief Builder

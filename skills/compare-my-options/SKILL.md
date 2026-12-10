@@ -1,6 +1,6 @@
 ---
 name: compare-my-options
-description: Compare choices using the user's priorities, explain trade-offs, and recommend a next step. Use when someone is choosing between two or more options and wants a reasoned comparison.
+description: Compare two or more everyday choices, such as a purchase, plan, tool, or offer, against the user's own priorities and recommend a next step. Use for personal or lower-stakes choices. For consequential strategic or investment decisions, use decision-brief-builder.
 ---
 
 # Compare options against what matters

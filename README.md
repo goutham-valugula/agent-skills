@@ -212,6 +212,8 @@ See [research, evidence, and candidate workflows](RESEARCH.md) for how prioritie
 
 Try a workflow on a real task and tell us what was useful, confusing, or missing. If an Agent Skill saves you time, **star the repository or share it** so others can find it. Please include the task context and expected result when suggesting an improvement; specific feedback is easier to act on than “make it better.”
 
+Adding or editing a skill? Run `python scripts/validate.py` first. It checks frontmatter, folder names, trigger wording, cross-references, and README links.
+
 ## Trust, privacy, and license
 
 Skills guide an AI assistant; they do not make it infallible. Check important dates, measurements, and claims against their sources. Never provide passwords, one-time codes, private keys, payment details, or unrelated private information to a skill.

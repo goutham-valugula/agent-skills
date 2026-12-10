@@ -1,6 +1,6 @@
 ---
 name: plan-my-week
-description: Turn user-provided commitments, tasks, and available time into a realistic weekly plan with priorities and buffers. Use when someone asks to organize the coming week or recover an overloaded schedule.
+description: Turn a quick list of commitments, tasks, and free hours into a simple weekly plan with priorities and buffers. Use for everyday requests like 'plan my week' or 'I'm overloaded'. For goal-driven planning with deferrals, dependencies, and fallbacks, use weekly-outcome-planner.
 ---
 
 # Make a realistic weekly plan

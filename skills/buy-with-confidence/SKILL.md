@@ -1,6 +1,6 @@
 ---
 name: buy-with-confidence
-description: Research current products or services and compare them against a user's needs, budget, and constraints. Use before buying when features, availability, or prices may have changed.
+description: Research current products or services and compare them against a user's needs, budget, and constraints. Use before buying when features, availability, or prices may have changed. For company-level market or competitor analysis, use competitor-landscape-report.
 ---
 
 # Compare before buying
