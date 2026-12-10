@@ -13,6 +13,7 @@
   <a href="https://github.com/goutham-valugula/agent-skills/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/goutham-valugula/agent-skills?style=for-the-badge&color=ffb84d"></a>
   <a href="https://github.com/goutham-valugula/agent-skills/network/members"><img alt="GitHub forks" src="https://img.shields.io/github/forks/goutham-valugula/agent-skills?style=for-the-badge&color=7b61ff"></a>
   <img alt="Agent Skills format" src="https://img.shields.io/badge/format-SKILL.md-16a085?style=for-the-badge">
+  <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-2d7ff9?style=for-the-badge"></a>
 </p>
 
 **Agent Skills by Gautix** is the collection name. The GitHub URL remains `goutham-valugula/agent-skills`, preserving existing links and the searchable phrase “agent skills.” These are reusable instructions, not standalone apps or magic capabilities: each workflow explains when it fits, what evidence to use, how to work through the task, and what a reviewable result should contain. Tool access still depends on the assistant you use.
@@ -223,7 +224,7 @@ Adding or editing a skill? Run `python scripts/validate.py` first. It checks fro
 
 Skills guide an AI assistant; they do not make it infallible. Check important dates, measurements, and claims against their sources. Never provide passwords, one-time codes, private keys, payment details, or unrelated private information to a skill.
 
-The skills are workflows and drafts, not professional certification or a guarantee of results. Review each file's boundaries before use. **No reuse license is currently included**, so do not assume that public visibility grants permission to redistribute or repackage the contents.
+The skills are workflows and drafts, not professional certification or a guarantee of results. Review each file's boundaries before use. Released under the [MIT License](LICENSE): you may use, copy, modify, and redistribute these skills, including commercially, provided the copyright and license notice stay with them. The license covers the text and scripts, not the accuracy of any result an assistant produces with them.
 
 ---
 
