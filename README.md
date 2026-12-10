@@ -52,6 +52,7 @@ Start with a work area, then choose just one skill:
 
 - **[Accounting & Finance](skills/accounting-finance/README.md):** have an AI agent compare exported bank and bookkeeping records, suggest matches, and flag exceptions for human review.
 - **[Design & Development](skills/design-development/README.md):** review and improve an interface with browser evidence.
+- **[NDT Inspection Services](skills/ndt-inspection/README.md):** draft invoices from field timesheets against a customer PO, extract PO rates, reconcile RT film and consumables, and check PO balance.
 - **Communication, planning, learning, and daily work:** choose from the individual skills below.
 
 Each skill is a standalone folder with its own `SKILL.md`. You can take just one skill; you do not need to use or install the whole collection. New industry folders will be added when there is a distinct, useful workflow for that domain—not just to fill a category.
@@ -80,6 +81,10 @@ Start with the job you need done. Each link opens a standalone skill; install or
 | Execution | [Launch Pre-mortem](skills/product-execution/launch-premortem/SKILL.md) | Rank plausible launch failure modes and define mitigations and triggers. |
 | Build & review | [Design to Ship Reviewer](skills/design-development/design-to-ship-reviewer/SKILL.md) | Improve an interface and inspect the rendered result with browser evidence. |
 | Finance | [Bank Reconciliation Reviewer](skills/accounting-finance/bank-reconciliation-reviewer/SKILL.md) | Compare bank and ledger exports; surface uncertain matches for human review. |
+| NDT services | [NDT Timesheet Invoice Drafter](skills/ndt-inspection/ndt-timesheet-invoice-drafter/SKILL.md) | Check timesheets against a PO and draft an invoice for manpower, equipment, RT film, and consumables. |
+| NDT services | [PO Rate Card Extractor](skills/ndt-inspection/po-rate-card-extractor/SKILL.md) | Extract chargeable rates and billing rules from a PO or sales order. |
+| NDT services | [RT Film and Consumables Reconciler](skills/ndt-inspection/rt-film-consumables-reconciler/SKILL.md) | Reconcile film sheets and consumables to shot logs and decide what is chargeable. |
+| NDT services | [PO Balance and Variation Checker](skills/ndt-inspection/po-balance-variation-checker/SKILL.md) | Check a draft against PO balance and validity; draft a variation request. |
 | Documents | [Document to Next Steps](skills/document-to-next-steps/SKILL.md) | Extract stated actions and deadlines from supplied documents. |
 | Communication | [Inbox to Action List](skills/inbox-to-action-list/SKILL.md) | Turn supplied messages into actions, dates, and draft replies. |
 | Communication | [Meeting Prep and Follow-up](skills/meeting-prep-follow-up/SKILL.md) | Prepare an agenda and capture decisions, owners, and next steps. |
