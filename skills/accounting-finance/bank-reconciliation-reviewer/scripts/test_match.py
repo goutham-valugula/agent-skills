@@ -91,6 +91,15 @@ class MatchTests(unittest.TestCase):
             statuses = {r["side"]: r["status"] for r in csv.DictReader(fh)}
         self.assertEqual(statuses, {"bank": match.UNIQUE, "ledger": match.UNIQUE})
 
+    def test_formula_like_text_is_neutralised_but_amounts_are_not(self):
+        bank = '2026-10-02,"=HYPERLINK(""http://example.test"",""x"")",@cmd,-12.00\n2026-10-03,-refund note,+1,5.00\n'
+        _, rows = self.run_match(bank, "2026-10-09,Other,,99.00\n")
+        first = rows[("bank", "B2")]
+        self.assertEqual(first["description"], "'=HYPERLINK(\"http://example.test\",\"x\")")
+        self.assertEqual(first["reference"], "'@cmd")
+        self.assertEqual(first["amount"], "-12.00")
+        self.assertEqual(rows[("bank", "B3")]["description"], "'-refund note")
+
 
 if __name__ == "__main__":
     unittest.main()

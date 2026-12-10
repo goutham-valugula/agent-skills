@@ -16,6 +16,8 @@ Rules (the same ones the skill describes):
   - Rows with several candidates are never paired; every candidate is listed.
   - Unreadable dates or amounts are reported as "Data issue", never repaired.
   - Every source row appears exactly once in the worksheet.
+  - Free-text cells that start with = + - @ tab or CR get a leading apostrophe so
+    spreadsheets cannot run them as formulas. Amounts are left as written.
 
 Example:
   python match.py --bank bank.csv --ledger ledger.csv --out worksheet.csv \\
@@ -39,7 +41,17 @@ DUPLICATE = "Possible duplicate"
 TIMING = "Timing item to check"
 ISSUE = "Data issue"
 
+# Free-text worksheet columns come from untrusted exports. They are escaped so a
+# spreadsheet never runs them as formulas. Amount and date columns are not touched.
+TEXT_FIELDS = ("row_id", "description", "reference", "candidate_ids", "evidence", "reviewer_question")
+
 COLUMN_DEFAULTS = {"date": "Date", "amount": "Amount", "desc": "Description", "ref": "Reference"}
+
+
+def safe_cell(value):
+    """Prefix text that a spreadsheet could read as a formula (CSV injection)."""
+    text = str(value)
+    return "'" + text if text[:1] in ("=", "+", "-", "@", "\t", "\r") else text
 
 
 def parse_amount(raw):
@@ -265,7 +277,7 @@ def run(args):
     with open(out_path, "w", newline="", encoding="utf-8-sig") as fh:
         writer = csv.DictWriter(fh, fieldnames=fields)
         writer.writeheader()
-        writer.writerows(sheet)
+        writer.writerows({k: (safe_cell(v) if k in TEXT_FIELDS else v) for k, v in r.items()} for r in sheet)
 
     def total(rows):
         return sum((r["amount"] for r in rows if not r["issues"]), Decimal(0))
