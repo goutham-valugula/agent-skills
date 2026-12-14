@@ -1,6 +1,14 @@
 # Agent Skills — research notes and candidate queue
 
-Updated: 2026-11-22
+Updated: 2026-12-14
+
+## 2026-12-14 — IT operations, security, network monitoring, automation, and consultancy domains
+
+- **Why these domains:** The collection had no workflows for system administrators, security-minded IT teams, or IT consultancies, although these jobs are frequent, evidence-heavy, and easy to get dangerously wrong (locking yourself out of SSH, wiping evidence during an incident, leaking API keys in an automation export). The maintainer works in this area, so the drafts can be checked against real practice.
+- **Sources read for factual rules:** OpenSSH behaviour (first value wins for most keywords, `Match` overrides, defaults such as `PermitRootLogin prohibit-password` and `MaxAuthTries 6`) follows the [sshd_config(5) manual page](https://man7.org/linux/man-pages/man5/sshd_config.5.html). Incident terms follow [NIST SP 800-61 Rev. 3](https://csrc.nist.gov/pubs/sp/800/61/r3/final) (April 2025, a CSF 2.0 Community Profile that supersedes Rev. 2). Known-exploited checks point to CISA's KEV feeds in [cisagov/kev-data](https://github.com/cisagov/kev-data) (CSV, JSON, and schema).
+- **Alternatives:** Mature tools already cover parts of this ground: configuration auditors, SIEMs and log tools, vulnerability scanners, monitoring suites, and n8n's own settings. These skills do not replace them. Their job is the human-in-the-loop step around the tools: reading exported evidence, ranking it, explaining it to the owner, and planning reversible changes.
+- **Design decisions:** Every new security and IT skill is defensive and read-only by default, asks for exported evidence rather than credentials, and hands destructive or externally visible steps back to a person. Three skills ship deterministic, standard-library scripts with unit tests (`sshd_audit.py`, `auth_triage.py`, `n8n_lint.py`) so the mechanical part is repeatable and CI-checked. CI now runs every `test_*.py` it finds.
+- **Evaluation status:** New drafts, not yet compared against a baseline on representative tasks. Next: run each scripted skill on at least two real, redacted inputs (one clean, one messy), and the planning skills on one realistic scenario each; revise from what is observed. Do not claim effectiveness before that.
 
 ## 2026-11-22 — Accounting & Finance category: bank reconciliation review
 

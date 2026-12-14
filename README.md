@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Turn messy inputs into clearer decisions and work you can verify.</strong><br>
-  A portable library of focused <code>SKILL.md</code> workflows for AI agents—from product discovery and management reports to planning, design review, and everyday work.
+  A portable library of focused <code>SKILL.md</code> workflows for AI agents—from system administration, security and network monitoring to product discovery, management reports, planning, and everyday work.
 </p>
 
 <p align="center">
@@ -14,6 +14,8 @@
   <a href="https://github.com/goutham-valugula/agent-skills/network/members"><img alt="GitHub forks" src="https://img.shields.io/github/forks/goutham-valugula/agent-skills?style=for-the-badge&color=7b61ff"></a>
   <img alt="Agent Skills format" src="https://img.shields.io/badge/format-SKILL.md-16a085?style=for-the-badge">
   <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/license-MIT-2d7ff9?style=for-the-badge"></a>
+  <img alt="47 skills" src="https://img.shields.io/badge/skills-47-ffc21a?style=for-the-badge">
+  <a href="https://github.com/goutham-valugula/agent-skills/actions/workflows/validate.yml"><img alt="Validate skills" src="https://img.shields.io/github/actions/workflow/status/goutham-valugula/agent-skills/validate.yml?branch=main&style=for-the-badge&label=checks"></a>
 </p>
 
 **Agent Skills by Gautix** is the collection name. The GitHub URL remains `goutham-valugula/agent-skills`, preserving existing links and the searchable phrase “agent skills.” These are reusable instructions, not standalone apps or magic capabilities: each workflow explains when it fits, what evidence to use, how to work through the task, and what a reviewable result should contain. Tool access still depends on the assistant you use.
@@ -29,6 +31,11 @@
 | Compare competitors and alternatives | [Competitor Landscape Report](skills/analysis/competitor-landscape-report/SKILL.md) |
 | Plan a realistic week around real capacity | [Weekly Outcome Planner](skills/planning/weekly-outcome-planner/SKILL.md) |
 | Improve and visually review a web interface | [Design to Ship Reviewer](skills/design-development/design-to-ship-reviewer/SKILL.md) |
+| Harden SSH on a server without locking yourself out | [SSH Hardening Review](skills/security/ssh-hardening-review/SKILL.md) |
+| Check whether anyone got into a server who shouldn't have | [Auth Log Triage](skills/security/auth-log-triage/SKILL.md) |
+| Keep calm and preserve evidence when something looks like an incident | [Incident First Hour](skills/security/incident-first-hour/SKILL.md) |
+| Find leaked secrets and open webhooks in n8n automations | [n8n Workflow Reviewer](skills/automation/n8n-workflow-reviewer/SKILL.md) |
+| Assess a new IT client and give the owner a 90-day roadmap | [IT Health Assessment](skills/it-consultancy/it-health-assessment/SKILL.md) |
 
 ### Use a skill in one prompt
 
@@ -51,6 +58,11 @@ The workflows aim to make uncertainty visible and keep consequential actions rev
 
 Start with a work area, then choose just one skill:
 
+- **[Security](skills/security/README.md):** harden SSH, triage auth logs, run the first hour of an incident, prioritise patches by real exploitation, and handle reported phishing. Defensive and read-only.
+- **[IT Operations](skills/it-operations/README.md):** diagnose servers from read-only evidence, offboard leavers completely, and prove backups restore.
+- **[Network & Monitoring](skills/network-monitoring/README.md):** plan monitoring and alerting that catches outages first, and locate network or VPN faults layer by layer.
+- **[Automation & AI Integration](skills/automation/README.md):** review n8n workflows and MCP servers before they touch production.
+- **[IT Consultancy & MSP](skills/it-consultancy/README.md):** assess a client's IT and scope a support engagement without disputes.
 - **[Accounting & Finance](skills/accounting-finance/README.md):** have an AI agent compare exported bank and bookkeeping records, suggest matches, and flag exceptions for human review.
 - **[Design & Development](skills/design-development/README.md):** review and improve an interface with browser evidence.
 - **[NDT Inspection Services](skills/ndt-inspection/README.md):** draft invoices from field timesheets against a customer PO, extract PO rates, reconcile RT film and consumables, and check PO balance.
@@ -80,6 +92,20 @@ Start with the job you need done. Each link opens a standalone skill; install or
 | Execution | [Quarterly Outcome Setter](skills/product-execution/quarterly-outcome-setter/SKILL.md) | Draft measurable quarterly objectives and key results with baseline checks. |
 | Execution | [Sprint Commitment Planner](skills/product-execution/sprint-commitment-planner/SKILL.md) | Plan sprint work against actual capacity, dependencies, and readiness. |
 | Execution | [Launch Pre-mortem](skills/product-execution/launch-premortem/SKILL.md) | Rank plausible launch failure modes and define mitigations and triggers. |
+| Security | [SSH Hardening Review](skills/security/ssh-hardening-review/SKILL.md) | Rank SSH daemon risks and plan reversible changes; tested read-only checker. |
+| Security | [Auth Log Triage](skills/security/auth-log-triage/SKILL.md) | Summarise SSH logins and flag success after failures, brute force and spraying; tested summariser. |
+| Security | [Incident First Hour](skills/security/incident-first-hour/SKILL.md) | Triage, preserve evidence, choose containment, and keep a timeline. |
+| Security | [Vulnerability Patch Prioritizer](skills/security/vulnerability-patch-prioritizer/SKILL.md) | Order fixes by known exploitation, exposure and asset importance. |
+| Security | [Phishing Report Triage](skills/security/phishing-report-triage/SKILL.md) | Judge a reported email from headers and links, and plan the cleanup. |
+| IT operations | [Server Health Triage](skills/it-operations/server-health-triage/SKILL.md) | Diagnose a slow or failing Linux or Windows server from read-only output. |
+| IT operations | [User Offboarding Runbook](skills/it-operations/user-offboarding-runbook/SKILL.md) | End a leaver's access on time and keep the business data. |
+| IT operations | [Backup and Restore Verifier](skills/it-operations/backup-restore-verifier/SKILL.md) | Map backup coverage against recovery targets and plan a restore test. |
+| Network | [Monitoring Coverage Planner](skills/network-monitoring/monitoring-coverage-planner/SKILL.md) | Decide what to monitor, thresholds, paging, and the right open-source tool. |
+| Network | [Network Outage Triage](skills/network-monitoring/network-outage-triage/SKILL.md) | Locate a connectivity or VPN fault layer by layer with read-only tests. |
+| Automation | [n8n Workflow Reviewer](skills/automation/n8n-workflow-reviewer/SKILL.md) | Catch secrets, open webhooks and silent failures in n8n exports; tested checker. |
+| Automation | [MCP Server Safety Review](skills/automation/mcp-server-safety-review/SKILL.md) | Review an MCP server's tools, credentials and injection risk before connecting it. |
+| Consultancy | [IT Health Assessment](skills/it-consultancy/it-health-assessment/SKILL.md) | Score a client's IT from evidence and build a 90-day roadmap. |
+| Consultancy | [IT Support Scope Builder](skills/it-consultancy/it-support-scope-builder/SKILL.md) | Draft a support scope with inclusions, exclusions and service levels. |
 | Build & review | [Design to Ship Reviewer](skills/design-development/design-to-ship-reviewer/SKILL.md) | Improve an interface and inspect the rendered result with browser evidence. |
 | Finance | [Bank Reconciliation Reviewer](skills/accounting-finance/bank-reconciliation-reviewer/SKILL.md) | Compare bank and ledger exports; surface uncertain matches for human review. |
 | NDT services | [NDT Timesheet Invoice Drafter](skills/ndt-inspection/ndt-timesheet-invoice-drafter/SKILL.md) | Check timesheets against a PO and draft an invoice for manpower, equipment, RT film, and consumables. |
@@ -218,11 +244,11 @@ See [research, evidence, and candidate workflows](RESEARCH.md) for how prioritie
 
 Try a workflow on a real task and tell us what was useful, confusing, or missing. If an Agent Skill saves you time, **star the repository or share it** so others can find it. Please include the task context and expected result when suggesting an improvement; specific feedback is easier to act on than “make it better.”
 
-Adding or editing a skill? Run `python scripts/validate.py` first. It checks frontmatter, folder names, trigger wording, cross-references, and README links.
+Adding or editing a skill? Read [CONTRIBUTING.md](CONTRIBUTING.md) and run `python scripts/validate.py` first. It checks frontmatter, folder names, trigger wording, cross-references, and README links. Want a workflow that isn't here? [Open a skill request](https://github.com/goutham-valugula/agent-skills/issues/new?template=skill-request.yml).
 
 ## Trust, privacy, and license
 
-Skills guide an AI assistant; they do not make it infallible. Check important dates, measurements, and claims against their sources. Never provide passwords, one-time codes, private keys, payment details, or unrelated private information to a skill.
+Skills guide an AI assistant; they do not make it infallible. The security and IT skills are defensive: use them only on systems you own or are authorised to administer, and remove secrets from logs and configs before sharing them. Check important dates, measurements, and claims against their sources. Never provide passwords, one-time codes, private keys, payment details, or unrelated private information to a skill.
 
 The skills are workflows and drafts, not professional certification or a guarantee of results. Review each file's boundaries before use. Released under the [MIT License](LICENSE): you may use, copy, modify, and redistribute these skills, including commercially, provided the copyright and license notice stay with them. The license covers the text and scripts, not the accuracy of any result an assistant produces with them.
 

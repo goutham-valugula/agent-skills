@@ -1,0 +1,24 @@
+name: Skill feedback
+description: Tell us how a skill worked on a real task
+title: "Feedback: "
+labels: ["feedback"]
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill
+      placeholder: ssh-hardening-review
+    validations:
+      required: true
+  - type: input
+    id: assistant
+    attributes:
+      label: Assistant and version
+      placeholder: Claude Code, Codex CLI, Gemini CLI, Copilot, Cursor...
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What was useful, what was wrong or missing, and what you expected. Remove private details.
+    validations:
+      required: true
