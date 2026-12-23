@@ -6,7 +6,7 @@ Thanks for helping improve Agent Skills by Gautix. The most useful contributions
 
 Open an issue with:
 
-- the skill you used and the assistant (Claude Code, Codex, Gemini CLI, Copilot, Cursor, or another)
+- the skill you used and the AI assistant you used it with (for example Codex, Gemini CLI, Copilot or Cursor)
 - a short description of the task, with private details removed
 - what was useful, what was wrong or missing, and what you expected instead
 

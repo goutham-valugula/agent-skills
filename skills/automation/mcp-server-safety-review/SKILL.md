@@ -37,4 +37,4 @@ Static review only. Do not run the server against production, call its tools, or
 
 ## Example request
 
-“I built an MCP server that lets Claude query our CRM's MySQL database for sales reports and also update ticket status. Here's the code and tool list. What must I fix before my team uses it?”
+“I built an MCP server that lets our AI assistant query our CRM's MySQL database for sales reports and also update ticket status. Here's the code and tool list. What must I fix before my team uses it?”

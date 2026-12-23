@@ -14,7 +14,7 @@ body:
     id: assistant
     attributes:
       label: Assistant and version
-      placeholder: Claude Code, Codex CLI, Gemini CLI, Copilot, Cursor...
+      placeholder: Codex CLI, Gemini CLI, Copilot, Cursor...
   - type: textarea
     id: what
     attributes:
