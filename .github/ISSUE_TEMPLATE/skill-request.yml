@@ -1,0 +1,30 @@
+name: Skill request
+description: Suggest a workflow you would like an AI agent to do properly
+title: "Skill request: "
+labels: ["skill-request"]
+body:
+  - type: textarea
+    id: job
+    attributes:
+      label: The job
+      description: What task should the skill do? Who does it and how often?
+      placeholder: Every Monday our IT lead reviews last week's failed backup jobs across 12 servers...
+    validations:
+      required: true
+  - type: textarea
+    id: inputs
+    attributes:
+      label: What you would give the agent
+      description: Files, exports or context. Do not paste real secrets or personal data.
+  - type: textarea
+    id: result
+    attributes:
+      label: What a good result looks like
+      description: The output you would want back and how you would check it.
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: What it must never do
+      description: Actions that should always stay with a person.
