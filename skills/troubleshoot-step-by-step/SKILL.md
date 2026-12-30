@@ -20,3 +20,7 @@ Summarize the setup, verified findings, likely causes, steps already tried, next
 ## Example request
 
 “My printer stopped connecting after I changed Wi-Fi routers. Help me check it one step at a time. Don’t reset it or change network settings without explaining what will be lost.”
+
+## Output shape
+
+A short illustrative sample is in [references/example-output.md](references/example-output.md). Match its structure, not its content; every name and detail in it is fictional.
